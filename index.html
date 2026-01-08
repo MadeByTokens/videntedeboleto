@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidente de Boletos (Offline)</title>
+</head>
+<body>
+    <div class="card">
+        <!-- Warning -->
+        <div style="background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; padding: 15px; border-radius: 4px; margin-bottom: 20px; font-size: 0.85em; text-align: justify;">
+            <strong>⚠️ AVISO:</strong> Esta ferramenta é um protótipo para fins informativos e de teste. O processamento de boletos é complexo e pode conter imprecisões. 
+            <strong>Não assumimos qualquer responsabilidade</strong> por decisões tomadas ou pagamentos efetuados com base nestas informações. Verifique sempre os dados diretamente no documento oficial do banco emissor antes de concluir qualquer transação.
+        </div>
+        
+        <button id="btnHelp" class="help-btn">❓ Ajuda</button>
+        <h1 style="text-align: left; padding-left: 10px;">🔮 Vidente de Boletos</h1>
+
+        <!-- Help Modal -->
+        <div id="helpModal" class="modal">
+            <div class="modal-content">
+                <span id="btnCloseHelp" class="close">&times;</span>
+                <h2 style="margin-top: 0; color: #333;">📖 Como Usar</h2>
+                <p><strong>1. Digitação:</strong> Cole a linha digitável (47 ou 48 números) do seu boleto no campo de texto.</p>
+                <p><strong>2. Scanner (Câmera):</strong> Clique em "Escanear Câmera". Aponte para o código de barras (as barras pretas, não os números). O sistema detectará o código de 44 dígitos automaticamente.</p>
+                <p><strong>3. Permissões:</strong> No celular (Android/iOS), é necessário permitir o acesso à câmera pelo navegador (Chrome/Safari) quando solicitado.</p>
+                <p><strong>4. Resultados:</strong> O sistema mostrará o Banco, Valor, Vencimento e validará os dígitos verificadores. Também gerará uma imagem visual do código de barras.</p>
+                <div style="background: #eee; padding: 10px; font-size: 0.9em; margin-top: 15px; border-radius: 4px;">
+                    <em><strong>Nota:</strong> O "Código de Barras" (44 dígitos) é diferente da "Linha Digitável" (47/48 dígitos). Esta ferramenta entende e processa ambos os formatos.</em>
+                </div>
+            </div>
+        </div>
+        
+        <div id="camera-container">
+            <div id="interactive" class="viewport"></div>
+            <div class="overlay"></div>
+            <button id="btnStopScan" style="background: #dc3545; margin: 10px; width: calc(100% - 20px); position: absolute; bottom: 0; z-index: 20;">Cancelar Câmera</button>
+        </div>
+
+        <p>Cole a linha digitável ou escaneie o código:</p>
+        <input type="text" id="inputBoleto" placeholder="Linha Digitável (47/48) ou Cód. Barras (44)">
+        
+        <div class="btn-group">
+            <button id="btnAnalisar">Verificar Detalhes</button>
+            <button id="btnScan" class="secondary">📷 Escanear Câmera</button>
+        </div>
+
+        <div id="barcode-overlay">
+            <svg id="barcode-fullscreen"></svg>
+            <p>Toque para fechar</p>
+        </div>
+
+        <div id="resultado">
+            <!-- Results will be injected here -->
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
