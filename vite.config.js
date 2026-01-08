@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/VidenteDeBoleto/',
+  base: '/videntedeboleto/',
   build: {
     outDir: 'dist',
   },
