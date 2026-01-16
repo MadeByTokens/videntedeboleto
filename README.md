@@ -1,4 +1,5 @@
-<img width="1024" height="506" alt="image" src="https://github.com/user-attachments/assets/6492c5c4-96f4-4fc2-b070-30ba01356128" />
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/122d227f-c6b7-482a-8c81-eadd8ad47368" />
+
 
 # Vidente de Boleto
 
