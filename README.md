@@ -1,6 +1,6 @@
-# Vidente de Boletos
+# Vidente de Boleto
 
-🔮 **Vidente de Boletos** is a web tool designed to decode, validate, and visualize Brazilian payment slips (Boletos). It supports both standard bank slips (Boletos Bancários) and collection slips (Boletos de Arrecadação/Convênio).
+🔮 **Vidente de Boleto** is a web tool designed to decode, validate, and visualize Brazilian payment slips (Boletos). It supports both standard bank slips (Boletos Bancários) and collection slips (Boletos de Arrecadação/Convênio).
 
 ## Features
 

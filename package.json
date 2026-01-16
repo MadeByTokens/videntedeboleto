@@ -1,7 +1,8 @@
 {
   "name": "videntedeboleto",
   "version": "1.0.0",
-  "description": "Vidente de Boletos - Decodificador de Boleto Online",
+  "description": "Vidente de Boleto - Decodificador de Boleto Online",
+  "main": "src/main.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
